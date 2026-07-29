@@ -113,7 +113,7 @@ export const projects = [
 // ── Social Links ─────────────────────────────────────────
 export const socialLinks = {
   github:   'https://github.com/sanjay-tech-dev',
-  linkedin: 'https://www.linkedin.com/in/sanjay-tech-dev',
+  linkedin: 'https://www.linkedin.com/in/sanjaykumar-tech-dev/',
   email:    'mailto:sanjaykumar.dev72@gmail.com',
 };
 

@@ -195,7 +195,7 @@ export default function Contact() {
             <ContactInfoCard
               icon={FiLinkedin}
               label="LinkedIn"
-              value="linkedin.com/in/sanjay-tech-dev"
+              value="linkedin.com/in/sanjaykumar-tech-dev/"
               href={socialLinks.linkedin}
               delay={0.2}
             />
